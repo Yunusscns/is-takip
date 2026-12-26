@@ -1,0 +1,5 @@
+.DS_Store
+.claude/
+# Uygulamadan alınan yedekler kişisel bilgi içerir, GitHub'a gitmesin
+is-takip-*.json
+is-takip-*.csv
