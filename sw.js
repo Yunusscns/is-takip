@@ -1,6 +1,6 @@
 /* Uygulamayı internetsiz açar.
    ÖNEMLİ: Herhangi bir dosyayı değiştirince SURUM'u artır, yoksa telefonlar eskisini gösterir. */
-const SURUM = 'is-takip-1';
+const SURUM = 'is-takip-2';
 const DOSYALAR = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest',
   'ikonlar/ikon-180.png', 'ikonlar/ikon-192.png', 'ikonlar/ikon-512.png'];
 

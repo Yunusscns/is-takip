@@ -107,8 +107,8 @@ main { padding: 16px; }
 .kutu + .kutu { margin-top: 10px; }
 .satir { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-bottom: 1px solid var(--cizgi); }
 .satir:last-child { border-bottom: 0; }
-.satir span:first-child { color: var(--soluk); flex: none; }
-.satir span:last-child { text-align: right; font-weight: 600; overflow-wrap: anywhere; min-width: 0; font-variant-numeric: tabular-nums; }
+.satir > span:first-child { color: var(--soluk); flex: none; }
+.satir > span:last-child { text-align: right; font-weight: 600; overflow-wrap: anywhere; min-width: 0; font-variant-numeric: tabular-nums; }
 .not { white-space: pre-wrap; overflow-wrap: anywhere; }
 
 .durumlar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -174,3 +174,26 @@ dialog { border: 0; border-radius: 16px; padding: 20px; width: min(440px, calc(1
 dialog::backdrop { background: rgba(20, 26, 23, .6); }
 dialog h2 { margin: 0 0 8px; font-size: 21px; }
 dialog p { margin-bottom: 18px; overflow-wrap: anywhere; }
+
+.ilgi { margin-bottom: 26px; }
+main > .ilgi:first-child h2 { margin-top: 0; }
+.ilgi .kutu { border-left: 6px solid var(--sari); }
+.ilgi .kutu + .kutu { margin-top: 0; }
+.ilgi-is { display: block; text-decoration: none; margin-bottom: 12px; }
+.ilgi-is > span { display: block; overflow-wrap: anywhere; }
+.ilgi-is .ad { font-weight: 700; font-size: 20px; line-height: 1.25; }
+.ilgi-is .neden { color: var(--kirmizi); font-weight: 650; margin-top: 3px; }
+.ilgi-is .alt { color: var(--soluk); margin-top: 3px; }
+.ilgi-is .alt b { color: var(--yazi); }
+.ilgi .yan > * { flex-basis: 110px; }
+.ilgi .yan > button { flex-basis: 100%; }
+.kisi { display: block; font-size: 20px; font-weight: 700; margin: 2px 0 12px; overflow-wrap: anywhere; }
+.yan.uc > * { flex-basis: 90px; padding: 8px 10px; }
+.secim { border: 0; padding: 0; margin-inline: 0; min-width: 0; }
+.secim > div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.secim label { position: relative; margin: 0; }
+.secim input { position: absolute; inset: 0; opacity: 0; min-height: 0; width: 100%; height: 100%; }
+.secim span { display: grid; place-items: center; min-height: 54px; background: var(--kart); border: 1px solid #8b958f; border-radius: var(--r); }
+.secim input:checked + span { background: var(--yazi); border-color: var(--yazi); color: #fff; }
+.secim input:focus-visible + span { outline: 3px solid #1668c7; outline-offset: 2px; }
+.secim legend { padding: 0; }

@@ -1,12 +1,12 @@
 # İş Takip
 
-Şantiyede başkalarına verilen işleri takip etmek için telefon uygulaması.
+İş sahibi ile işi yapanı buluşturup aradan payını alan kişiler için telefon uygulaması.
 
-- Hangi iş kime verildi, hangi şantiyede
+- Bugün kimin aranması gerektiği: onayı, bitişi ya da ödemesi geciken işler
+- Her işin sahibi, yapanı ve yeri
 - Onay bekliyor mu, onaylandı mı, yapılıyor mu, bitti mi
-- Parası geldi mi, ne kadarı kaldı
-- Gününü geçiren işler listenin en üstünde çıkar
-- Firmayı tek dokunuşla arama, WhatsApp'tan durum sorma
+- Pay ne kadar (istenirse yüzdeyle hesaplar), kim verecek, ne zaman verecek, ne kadarı geldi
+- İki tarafı da tek dokunuşla arama, WhatsApp'tan sorma (mesajlara pay ve tutar yazılmaz)
 - İnternet olmadan da açılır
 
 ## Telefona kurma
